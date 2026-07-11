@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cdf8wx3yifrse"]
+
+[ext_resource type="Script" uid="uid://dva4de6s1xhj1" path="res://Entities/CityGrid.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://ddw0fuaweysor" path="res://UI/UIManager.gd" id="2_h2yge"]
+[ext_resource type="Script" uid="uid://brbttd8ai2jhi" path="res://Core/Main.gd" id="4_main"]
+
+[node name="Main" type="Node2D" unique_id=1217276371]
+script = ExtResource("4_main")
+
+[node name="CityGrid" type="Node2D" parent="." unique_id=486791954]
+script = ExtResource("1_0xm2m")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=146962457]
+script = ExtResource("2_h2yge")

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://e8v14t80roj7"]
+
+[ext_resource type="Script" uid="uid://c8d4p0ffqqe2g" path="res://UI/CardUI.gd" id="1_gf2xd"]
+
+[node name="CardUI" type="Panel" unique_id=1961473687]
+custom_minimum_size = Vector2(120, 170)
+offset_right = 120.0
+offset_bottom = 170.0
+script = ExtResource("1_gf2xd")
