@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://minaouro234"]
+
+[ext_resource type="Script" uid="uid://b5hphso4vngq7" path="res://Data/CardData.gd" id="1_52abq"]
+[ext_resource type="Texture2D" uid="uid://ckecs7c4n42yt" path="res://Assets/Sprites/mina.png" id="2_texture"]
+
+[resource]
+script = ExtResource("1_52abq")
+id = "mina"
+card_name = "Mina de Ouro"
+cost_gold = 10
+icon_emoji = "M"
+texture = ExtResource("2_texture")
+texture_offset = Vector2(0, -5)
+texture_scale = 0.5
+color = Color(0.5, 0.5, 0.55, 1)
+production_gold = 5
+build_time = 2
+workers_required = 2
+workers_slot = 2
+synergy_target = "mina"
+synergy_resource = "gold"
+synergy_bonus_amount = 2
+metadata/_custom_type_script = "uid://b5hphso4vngq7"

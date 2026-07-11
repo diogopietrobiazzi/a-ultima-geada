@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://mcoryt8k3e7c"]
+
+[ext_resource type="Script" uid="uid://b5hphso4vngq7" path="res://Data/CardData.gd" id="1_52abq"]
+[ext_resource type="Texture2D" uid="uid://cn4r243ka3fq6" path="res://Assets/Sprites/fazenda.png" id="2_texture"]
+
+[resource]
+script = ExtResource("1_52abq")
+id = "fazenda"
+card_name = "Fazenda"
+cost_gold = 5
+cost_wood = 10
+icon_emoji = "F"
+texture = ExtResource("2_texture")
+texture_offset = Vector2(0, -1)
+texture_scale = 0.9
+color = Color(0.33, 0.55, 0.25, 1)
+production_food = 8
+build_time = 2
+workers_required = 2
+workers_slot = 2
+synergy_target = "lago"
+synergy_resource = "food"
+synergy_bonus_amount = 3
+metadata/_custom_type_script = "uid://b5hphso4vngq7"

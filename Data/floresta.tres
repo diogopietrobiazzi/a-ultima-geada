@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://c76lkvui176ga"]
+
+[ext_resource type="Script" uid="uid://b5hphso4vngq7" path="res://Data/CardData.gd" id="1_52abq"]
+[ext_resource type="Texture2D" uid="uid://dcwfrl8f4r282" path="res://Assets/Sprites/floresta.png" id="2_texture"]
+
+[resource]
+script = ExtResource("1_52abq")
+id = "floresta"
+card_name = "Floresta Densa"
+icon_emoji = "A"
+texture = ExtResource("2_texture")
+texture_offset = Vector2(0, -11)
+texture_scale = 0.8
+color = Color(0.2, 0.4, 0.3, 1)
+is_obstacle = true
+metadata/_custom_type_script = "uid://b5hphso4vngq7"

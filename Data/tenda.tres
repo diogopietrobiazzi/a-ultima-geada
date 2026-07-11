@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://dw0uwte3vdo66"]
+
+[ext_resource type="Script" uid="uid://b5hphso4vngq7" path="res://Data/CardData.gd" id="1_52abq"]
+[ext_resource type="Texture2D" uid="uid://c87yx8rephs1c" path="res://Assets/Sprites/tenda.png" id="2_texture"]
+
+[resource]
+script = ExtResource("1_52abq")
+id = "tenda"
+card_name = "Tenda"
+cost_gold = 3
+icon_emoji = "T"
+texture = ExtResource("2_texture")
+texture_offset = Vector2(5, -7)
+texture_scale = 0.4
+color = Color(0.75, 0.55, 0.25, 1)
+adds_population = 1
+build_time = 1
+workers_slot = 1
+synergy_target = ""
+synergy_resource = ""
+synergy_bonus_amount = 0
+metadata/_custom_type_script = "uid://b5hphso4vngq7"

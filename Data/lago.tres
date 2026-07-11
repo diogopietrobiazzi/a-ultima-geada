@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://2haa2d4rrt7f"]
+
+[ext_resource type="Script" uid="uid://b5hphso4vngq7" path="res://Data/CardData.gd" id="1_52abq"]
+[ext_resource type="Texture2D" uid="uid://o6gw20auhosh" path="res://Assets/Sprites/lago.png" id="2_texture"]
+
+[resource]
+script = ExtResource("1_52abq")
+id = "lago"
+card_name = "Lago Congelado"
+icon_emoji = "G"
+texture = ExtResource("2_texture")
+texture_scale = 1.1
+color = Color(0.4, 0.7, 0.9, 1)
+is_obstacle = true
+metadata/_custom_type_script = "uid://b5hphso4vngq7"
